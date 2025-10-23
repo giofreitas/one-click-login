@@ -68,7 +68,7 @@ class OneClickLogin {
 						<td style="vertical-align:middle"><?php echo $databases[$database] ?></td>	
 						<td>
 							<form action="" method="post">
-								<input type="hidden" name="auth[driver]" value="<?php echo $this->driver; ?>">
+								<input type="hidden" name="auth[driver]" value="<?php echo $server["driver"]; ?>">
 								<input type="hidden" name="auth[server]" value="<?php echo $host; ?>">
 								<input type="hidden" name="auth[username]" value="<?php echo htmlentities($server["username"]); ?>">
 								<input type="hidden" name="auth[password]" value="<?php echo htmlentities($server["pass"]); ?>">

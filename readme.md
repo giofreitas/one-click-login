@@ -16,6 +16,7 @@ return [
         'databases' => array(
             '{database_1_name}' => 'Database 1',
             '{database_2_name}' => 'Database 2'
+        'driver'   => 'server' ,   // or  'pgsql' or 'oracle'
         )
     ),
 ];
